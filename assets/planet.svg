@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-label="Spinning planet with the words Think Like a Planet orbiting it">
+  <style>
+    .spin   { animation: spin 40s linear infinite; transform-origin: 400px 210px; }
+    .float  { animation: float 6s ease-in-out infinite; }
+    .land   { animation: land 14s linear infinite; }
+    .clouds { animation: land 9s linear infinite; }
+    .ring1  { animation: spin 90s linear infinite; transform-origin: 400px 210px; }
+    .ring2  { animation: spin 60s linear infinite reverse; transform-origin: 400px 210px; }
+    .glow   { animation: breathe 6s ease-in-out infinite; }
+    .arrow  { animation: draw 4s ease-in-out infinite; }
+    .tw     { animation: twinkle 3s ease-in-out infinite; }
+    .tw:nth-child(2n) { animation-delay: 1s; }
+    .tw:nth-child(3n) { animation-delay: 2s; animation-duration: 4s; }
+    @keyframes spin    { to { transform: rotate(360deg); } }
+    @keyframes float   { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes land    { from { transform: translateX(0); } to { transform: translateX(-200px); } }
+    @keyframes breathe { 0%,100% { opacity: .25; } 50% { opacity: .55; } }
+    @keyframes draw    { 0% { stroke-dashoffset: 160; } 45%,80% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -160; } }
+    @keyframes twinkle { 0%,100% { opacity: .15; } 50% { opacity: .8; } }
+  </style>
+  <defs>
+    <radialGradient id="g" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#1f7a64"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shade" cx="35%" cy="30%" r="75%">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/>
+    </radialGradient>
+    <clipPath id="p"><circle cx="400" cy="210" r="88"/></clipPath>
+    <path id="orbit" d="M400,210 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0"/>
+    <!-- one 200px-wide tile of continents, repeated for a seamless spin -->
+    <g id="tile">
+      <path fill="#7d7a2a" d="M20,150 C10,110 40,80 70,95 C95,105 85,140 120,150 C150,160 170,200 140,240 C120,270 60,280 40,250 C25,225 30,185 20,150Z"/>
+      <path fill="#d4917b" d="M110,140 C100,110 130,90 160,100 C190,110 195,150 185,190 C175,225 140,230 120,205 C105,185 118,165 110,140Z"/>
+      <path fill="#7d7a2a" d="M150,255 C170,245 200,255 195,280 C190,300 160,300 150,285Z"/>
+    </g>
+  </defs>
+
+  <rect width="800" height="420" fill="#0d1117"/>
+
+  <!-- speckles -->
+  <g fill="#c9d1d9">
+    <circle class="tw" cx="60"  cy="50"  r="1.6"/><circle class="tw" cx="140" cy="320" r="1.2"/>
+    <circle class="tw" cx="220" cy="110" r="1.8"/><circle class="tw" cx="90"  cy="230" r="1"/>
+    <circle class="tw" cx="610" cy="70"  r="1.5"/><circle class="tw" cx="700" cy="180" r="1.2"/>
+    <circle class="tw" cx="560" cy="350" r="1.8"/><circle class="tw" cx="740" cy="300" r="1"/>
+    <circle class="tw" cx="250" cy="380" r="1.3"/><circle class="tw" cx="660" cy="390" r="1.6"/>
+    <circle class="tw" cx="320" cy="40"  r="1.1"/><circle class="tw" cx="500" cy="30"  r="1.4"/>
+  </g>
+
+  <circle class="glow" cx="400" cy="210" r="170" fill="url(#g)"/>
+
+  <g fill="none" stroke="#30363d" stroke-width="1.2">
+    <circle class="ring1" cx="400" cy="210" r="180" stroke-dasharray="2 10"/>
+    <circle class="ring2" cx="400" cy="210" r="196" stroke-dasharray="14 18"/>
+  </g>
+
+  <g class="float">
+    <!-- planet -->
+    <g clip-path="url(#p)">
+      <circle cx="400" cy="210" r="88" fill="#0f6b5c"/>
+      <g class="land">
+        <use href="#tile" x="300"/><use href="#tile" x="500"/><use href="#tile" x="700"/>
+      </g>
+      <circle cx="400" cy="210" r="88" fill="url(#shade)"/>
+    </g>
+
+    <!-- arrow -->
+    <path class="arrow" d="M330,232 C380,255 440,240 468,190" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="160"/>
+    <path d="M452,192 L470,186 L472,206" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- orbiting text -->
+    <g class="spin">
+      <text font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="34" fill="#fff" letter-spacing="9">
+        <textPath href="#orbit">THINK LIKE A PLANET ·</textPath>
+      </text>
+    </g>
+  </g>
+</svg>
