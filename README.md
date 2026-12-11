@@ -11,9 +11,13 @@ passionate about data science and food policy. You can find me browsing the poli
 
 Most of the projects on here are written in R, Python or Javascript. They include a variety of data visualisation, modelling and other random projects.
 
+Check out [my website](https://jokasan.github.io/portfolio_js/), to learn more! You can also connect with me on [LinkedIn](https://www.linkedin.com/in/nils-indreiten-12991351/).
+
+<div align="center">
+  <img height=200 src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jokasan&theme=github_dark" />
+</div>
+
 <div align="center">
   <img height=200 src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jokasan&theme=github_dark" />
   <img height=200 src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jokasan&theme=github_dark" />
 </div>
-
-Check out [my website](https://jokasan.github.io/portfolio_js/), to learn more! You can also connect with me on [LinkedIn](https://www.linkedin.com/in/nils-indreiten-12991351/).
