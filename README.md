@@ -3,7 +3,9 @@
     <img src="./assets/planet.svg" width="70%" alt="Animated spinning planet orbited by the words Think Like a Planet" />
   </a>
 </div>
+
 ### Yo ✌🏼🚀
+
 My name is Nils Indreiten, I am a data scientist at [Danone](https://www.danone.com/), I build systems and data products to inform stakeholder decision making. My peers call me the curious homosapien, I am
 passionate about data science and food policy. You can find me browsing the politics section at my local library or at a cafe debugging code.
 
