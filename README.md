@@ -9,9 +9,8 @@
 My name is Nils Indreiten, I am a data scientist at [Danone](https://www.danone.com/), I build systems and data products to inform stakeholder decision making. My peers call me the curious homosapien, I am
 passionate about data science and food policy. You can find me browsing the politics section at my local library or at a cafe debugging code.
 
-Most of the projects on here are written in R, Python or Javascript. They include a variety of data visualisation, modelling and other random projects.
-
-Check out [my website](https://jokasan.github.io/portfolio_js/), to learn more! You can also connect with me on [LinkedIn](https://www.linkedin.com/in/nils-indreiten-12991351/).
+Most of the projects on here are written in R, Python or Javascript. They include a variety of data visualisation, modelling and other random projects. Check
+out [my website](https://jokasan.github.io/portfolio_js/), to learn more! You can also connect with me on [LinkedIn](https://www.linkedin.com/in/nils-indreiten-12991351/).
 
 <div align="center">
   <img height=200 src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jokasan&theme=github_dark" />
